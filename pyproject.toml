@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "albert-mobile-manipulator"
+version = "1.0.0"
+description = "Motion planning and control of a mobile manipulator in a simulated bar."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "casadi",
+    "matplotlib",
+    "numpy<2",
+    "pillow",
+    "pybullet",
+    "robotmodels==0.2.0",
+    "scipy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools]
+packages = ["albert"]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
