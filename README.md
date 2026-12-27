@@ -1,4 +1,4 @@
-# Albert serves drinks
+# MPC Pick-and-Place for a Mobile Manipulator
 
 Albert is a robot on wheels with a 7-joint arm. In a simulated bar it picks up a bottle, drives it across the room and puts it down on another table.
 
